@@ -10,7 +10,15 @@ My current work centers on **LLM applications, retrieval-augmented generation, a
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:adapaania1@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-View_projects-181717?style=flat-square&logo=github&logoColor=white)](https://adapaania.github.io/portfolio/)
 
-## Featured AI project
+## Featured projects
+
+### [Merge Gate](https://github.com/adapaania/merge-gate)
+
+An evaluation-backed control plane for AI-authored pull requests. Merge Gate recommends **auto-merge candidate**, **human review**, or **block** from observable evidence. It combines versioned repository policy, deterministic hard checks, and a schema-constrained Claude judge whose every claim must cite a verified source. It runs as a reusable GitHub Action, with opt-in GitHub-native auto-merge only for verified candidates.
+
+`Python` `Anthropic API` `Pydantic` `GitHub Actions` `Streamlit`
+
+**AI engineering focus:** LLM-as-judge · citation verification · fail-closed safety · policy as code · evaluation (critical recall, escalation precision) · [live dashboard](https://merge-gate-shzqgrdowxhuply6fhsykf.streamlit.app/)
 
 ### [CreditLens](https://github.com/adapaania/credit-lens)
 
@@ -20,28 +28,29 @@ An agentic RAG system for commercial credit analysis. CreditLens ingests SEC 10-
 
 **AI engineering focus:** document ingestion · embeddings and retrieval · grounded generation · agent orchestration · evaluation · API design
 
-## More projects
+### [Credit Risk Monitor](https://github.com/adapaania/credit-risk-monitor)
 
-### [Credit Risk Modeling & Loan Default Prediction](https://github.com/adapaania/credit-risk-analysis)
+A PostgreSQL borrower-monitoring system built on 120 quarterly SEC statements from 10 companies. Each company gets a simulated loan; the database computes financial ratios, checks loan covenants, assigns a rule-based risk grade, and flags breaches for review. New quarters can be added and checked without rebuilding the database. (Team project, FE513.)
 
-An end-to-end machine learning pipeline covering exploratory analysis, feature engineering, preprocessing, model comparison, and evaluation for loan default prediction.
+`PostgreSQL` `SQL` `Python` `SEC EDGAR`
 
-`Python` `scikit-learn` `pandas` `Jupyter`
+## Experience
 
-### [Data Visualization Portfolio](https://github.com/adapaania/data-visualisation)
+### Data Science Intern · HDFC Capital Advisors Ltd. · May 2023 – Jun 2023
 
-A collection of visual analytics projects focused on turning complex datasets into clear, decision-ready insights.
-
-`Python` `R` `Tableau` `MATLAB`
+- Built a credit-risk modeling pipeline using account and credit-enquiry data for 222,990 development records and a separate 39,417-record test set.
+- Engineered repayment-history, loan-amount, and enquiry-recency features; selected 68 predictors using recursive feature elimination.
+- Benchmarked Logistic Regression, LightGBM, and XGBoost; Logistic Regression achieved the highest test ROC-AUC at 0.655 (KS 0.225).
 
 ## AI engineering toolkit
 
 - **LLM systems:** retrieval-augmented generation, agentic workflows, prompt design, grounded generation
+- **LLM evaluation & safety:** LLM-as-judge, citation verification, structured outputs, fail-closed design
 - **Retrieval & data:** Qdrant, vector search, document ingestion, SQL, PostgreSQL
-- **Machine learning:** scikit-learn, feature engineering, classification, model evaluation
+- **Machine learning:** scikit-learn, LightGBM, XGBoost, feature engineering, classification, model evaluation
 - **Backend & applications:** Python, FastAPI, REST APIs, Next.js
 - **Data tooling:** pandas, NumPy, Jupyter, R, Tableau
-- **Engineering workflow:** Git, GitHub, modular pipelines, evaluation harnesses
+- **Engineering workflow:** Git, GitHub Actions, modular pipelines, evaluation harnesses
 
 ## What I'm working on
 
@@ -54,4 +63,4 @@ A collection of visual analytics projects focused on turning complex datasets in
 
 I'm happy to connect about AI engineering, LLM applications, machine learning systems, and applied AI opportunities.
 
-**[LinkedIn](https://www.linkedin.com/in/aania-adap-aab93a237/) · [Email](mailto:adapaania1@gmail.com) · [Portfolio](https://github.com/adapaania/portfolio)**
+**[LinkedIn](https://www.linkedin.com/in/aania-adap-aab93a237/) · [Email](mailto:adapaania1@gmail.com) · [Portfolio](https://adapaania.github.io/portfolio/)**
